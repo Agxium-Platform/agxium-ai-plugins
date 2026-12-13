@@ -1,0 +1,22 @@
+{
+  "generatedBy": "Agxium.Mcp.Worker scripts/export-public-skills.ts",
+  "sourceCommit": "0d82b4b9d4e446084de2a7ed0dc42a588b394b3f",
+  "note": "Generated copies of the skills that /public/mcp serves. Do not edit them here; change the server registry and export again.",
+  "skills": [
+    {
+      "name": "agxium-core",
+      "uri": "skill://agxium/agxium-core/SKILL.md",
+      "digest": "sha256:bc1fda3b7057306f0e4f7eb74e799dedb7a78aa6bba5b70fe862fe7aed40933c"
+    },
+    {
+      "name": "agxium-payment-status",
+      "uri": "skill://agxium/agxium-payment-status/SKILL.md",
+      "digest": "sha256:7a60449307cfdea1b08213a05ee739c55deb9b26d79539c6bb38fce341766011"
+    },
+    {
+      "name": "agxium-problem-reporting",
+      "uri": "skill://agxium/agxium-problem-reporting/SKILL.md",
+      "digest": "sha256:079545680add98423e0daff6997ab3518e989d245dd5e1b754a23a22f0c3df68"
+    }
+  ]
+}

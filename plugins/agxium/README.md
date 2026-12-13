@@ -1,0 +1,41 @@
+# Agxium plugin for Claude
+
+The Agxium plugin connects Claude to your Agxium account through the Agxium MCP server at `https://mcp.agxium.com/public/mcp`. It lets Claude answer questions about your own Agxium data without changing it.
+
+## What it does
+
+With the plugin enabled, Claude can:
+
+- list the Agxium businesses you are allowed to access,
+- show minimized summaries of recent orders,
+- report the current payment status of an existing order, as Agxium records it,
+- show whether a business is verified.
+
+Every tool is read-only. The plugin cannot create or submit orders, move money, approve anything, or change business records. Each call is recorded in Agxium's internal access log.
+
+## Setup
+
+1. Install the plugin in Claude Code:
+
+   ```
+   /plugin install agxium --marketplace Agxium-Platform/agxium-ai-plugins
+   ```
+
+2. The first time Claude calls an Agxium tool, sign in to Agxium in your browser and approve access. Agxium uses OAuth, so Claude never sees your password.
+3. You need an Agxium account with access to at least one business.
+
+## Example questions
+
+- "Which Agxium businesses can I access?"
+- "Show my recent Agxium orders and the payment status of the most recent one."
+- "Is my Agxium business verified?"
+
+## Skills
+
+The `skills/` folder holds the same guidance the Agxium MCP server publishes as `skill://agxium/<name>/SKILL.md`: reporting Agxium state truthfully, reading payment status without treating a redirect or partial payment as success, and helping you report a platform problem through the Agxium feedback form. These files are generated from the server's skill registry (see `SKILLS_SOURCE.json`); do not edit them by hand.
+
+## Support and policies
+
+- Support: https://agxium.com/support
+- Privacy policy: https://agxium.com/privacy
+- Terms of service: https://agxium.com/terms

@@ -1,0 +1,18 @@
+{
+  "name": "agxium",
+  "description": "Official Agxium plugins for Claude.",
+  "owner": {
+    "name": "Agxium Corporation",
+    "email": "support@agxium.com",
+    "url": "https://agxium.com/"
+  },
+  "plugins": [
+    {
+      "name": "agxium",
+      "source": "./plugins/agxium",
+      "description": "Review the Agxium businesses you can access, recent order summaries, payment status, and business verification without changing business data.",
+      "category": "productivity",
+      "tags": ["business", "orders", "payments", "verification"]
+    }
+  ]
+}
