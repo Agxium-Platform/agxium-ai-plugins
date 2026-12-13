@@ -1,6 +1,6 @@
 {
   "generatedBy": "Agxium.Mcp.Worker scripts/export-public-skills.ts",
-  "sourceCommit": "0d82b4b9d4e446084de2a7ed0dc42a588b394b3f",
+  "sourceCommit": "903d6310a3de17e828a5fbd51ba58e9c777789a3",
   "note": "Generated copies of the skills that /public/mcp serves. Do not edit them here; change the server registry and export again.",
   "skills": [
     {
