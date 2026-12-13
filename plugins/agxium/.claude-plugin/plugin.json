@@ -1,0 +1,32 @@
+{
+  "name": "agxium",
+  "displayName": "Agxium",
+  "version": "1.0.0",
+  "description": "Review the Agxium businesses you can access, recent order summaries, payment status, and business verification without changing business data.",
+  "author": {
+    "name": "Agxium Corporation",
+    "email": "support@agxium.com",
+    "url": "https://agxium.com/"
+  },
+  "homepage": "https://agxium.com/",
+  "repository": "https://github.com/Agxium-Platform/agxium-ai-plugins",
+  "license": "LicenseRef-Agxium-Proprietary",
+  "keywords": [
+    "agxium",
+    "business",
+    "orders",
+    "payments",
+    "verification"
+  ],
+  "network": {
+    "hosts": [
+      "mcp.agxium.com",
+      "feedback.agxium.com"
+    ]
+  },
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://agxium.com/",
+  "supportUrl": "https://agxium.com/support",
+  "privacyPolicyUrl": "https://agxium.com/privacy",
+  "termsOfServiceUrl": "https://agxium.com/terms"
+}

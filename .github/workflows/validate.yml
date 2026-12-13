@@ -1,0 +1,50 @@
+name: Validate plugins
+
+# Validates the Claude marketplace and the Agxium plugin on every pull request to main and on
+# pushes to main. Validation only: no publishing, no secrets.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-plugins-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  claude-plugin:
+    name: claude plugin validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Pinned so a new CLI release cannot change the verdict without a reviewed change here.
+      CLAUDE_CODE_VERSION: "2.1.346"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # The package's install step fetches its native binary, so scripts stay on.
+      - name: Install Claude Code
+        run: npm install --global "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}"
+
+      - name: Validate the Agxium plugin (directory profile)
+        run: claude plugin validate --strict --profile directory plugins/agxium
+
+      - name: Validate the marketplace
+        run: claude plugin validate --strict .
+
+      - name: Check the MCP server points at the public profile
+        run: |
+          url=$(node -e 'console.log(require("./plugins/agxium/.mcp.json").mcpServers.agxium.url)')
+          test "$url" = "https://mcp.agxium.com/public/mcp" || { echo "Unexpected MCP URL: $url"; exit 1; }
