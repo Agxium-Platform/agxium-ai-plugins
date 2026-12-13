@@ -21,7 +21,7 @@ Every tool is read-only. The plugin cannot create or submit orders, move money, 
    /plugin install agxium --marketplace Agxium-Platform/agxium-ai-plugins
    ```
 
-2. The first time Claude calls an Agxium tool, sign in to Agxium in your browser and approve access. Agxium uses OAuth, so Claude never sees your password.
+2. Sign in: Claude Code shows the `agxium` server as needing authentication. Run `/mcp`, select `agxium`, and sign in to Agxium in your browser to approve access. Agxium uses OAuth, so Claude never sees your password.
 3. You need an Agxium account with access to at least one business.
 
 ## Example questions

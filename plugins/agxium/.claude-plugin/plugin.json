@@ -10,9 +10,20 @@
   },
   "homepage": "https://agxium.com/",
   "repository": "https://github.com/Agxium-Platform/agxium-ai-plugins",
-  "license": "Proprietary",
-  "keywords": ["agxium", "business", "orders", "payments", "verification"],
-  "network": { "hosts": ["mcp.agxium.com"] },
+  "license": "LicenseRef-Agxium-Proprietary",
+  "keywords": [
+    "agxium",
+    "business",
+    "orders",
+    "payments",
+    "verification"
+  ],
+  "network": {
+    "hosts": [
+      "mcp.agxium.com",
+      "feedback.agxium.com"
+    ]
+  },
   "icon": "./assets/icon.png",
   "documentationUrl": "https://agxium.com/",
   "supportUrl": "https://agxium.com/support",

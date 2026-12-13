@@ -40,10 +40,12 @@ npm run export:public-skills -- --out <this repo>/plugins/agxium/skills --source
 
 `npm run export:public-skills -- --check <this repo>/plugins/agxium/skills` confirms the copies match what the server serves.
 
+Then raise `version` in `plugins/agxium/.claude-plugin/plugin.json` in the same pull request. Claude Code keeps installed users on their cached copy until that version changes, so new skills reach no one without the bump.
+
 ## Validation
 
 ```
-claude plugin validate --strict plugins/agxium
+claude plugin validate --strict --profile directory plugins/agxium
 claude plugin validate --strict .
 ```
 
