@@ -18,13 +18,7 @@
     "payments",
     "verification"
   ],
-  "network": {
-    "hosts": [
-      "mcp.agxium.com",
-      "feedback.agxium.com"
-    ]
-  },
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.agxium.com/support#connect-claude",
   "supportUrl": "https://agxium.com/support",
   "privacyPolicyUrl": "https://agxium.com/privacy",

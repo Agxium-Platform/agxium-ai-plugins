@@ -34,8 +34,13 @@ Every tool is read-only. The plugin cannot create or submit orders, move money, 
 
 The `skills/` folder holds the same guidance the Agxium MCP server publishes as `skill://agxium/<name>/SKILL.md`: reporting Agxium state truthfully, reading payment status without treating a redirect or partial payment as success, and helping you report a platform problem through the Agxium feedback form. These files are generated from the server's skill registry (see `SKILLS_SOURCE.json`); do not edit them by hand.
 
+## Network access
+
+The plugin connects to one server, `mcp.agxium.com`, for its four read-only tools. The problem-reporting skill also uses the Agxium feedback service at `feedback.agxium.com`: only after you agree to a report draft, it either sends that draft there to get a submission link for you, or gives you the feedback form link to submit it yourself. Reports are published to the public Agxium issue hub once you submit them. The plugin sends nothing anywhere else.
+
 ## Support and policies
 
+- Documentation: https://www.agxium.com/support#connect-claude
 - Support: https://agxium.com/support
 - Privacy policy: https://agxium.com/privacy
 - Terms of service: https://agxium.com/terms
