@@ -15,10 +15,11 @@ Every tool is read-only. The plugin cannot create or submit orders, move money, 
 
 ## Setup
 
-1. Install the plugin in Claude Code:
+1. Add Agxium from Claude's plugin directory, or in Claude Code add this marketplace and install the plugin:
 
    ```
-   /plugin install agxium --marketplace Agxium-Platform/agxium-ai-plugins
+   /plugin marketplace add Agxium-Platform/agxium-ai-plugins
+   /plugin install agxium@agxium
    ```
 
 2. Sign in: Claude Code shows the `agxium` server as needing authentication. Run `/mcp`, select `agxium`, and sign in to Agxium in your browser to approve access. Agxium uses OAuth, so Claude never sees your password.

@@ -4,13 +4,7 @@ Official Agxium plugins for AI assistants. Each one connects to the Agxium MCP s
 
 ## Claude
 
-This repository is a Claude plugin marketplace named `agxium`. Install the Agxium plugin in Claude Code with:
-
-```
-/plugin install agxium --marketplace Agxium-Platform/agxium-ai-plugins
-```
-
-or add the marketplace first and then install:
+This repository is a Claude plugin marketplace named `agxium`. Install the Agxium plugin in Claude Code by adding the marketplace and then installing:
 
 ```
 /plugin marketplace add Agxium-Platform/agxium-ai-plugins
